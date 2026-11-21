@@ -111,7 +111,7 @@
     <ul>
       <li><strong>Today, no account, no login, no cloud sync.</strong> Every account, balance and transaction you enter is stored only in NetPath's local storage on your device.</li>
       <li>We never see it, back it up, or have a way to retrieve it — if you delete the app, it's gone, unless you exported a backup yourself.</li>
-      <li>Looking up a live crypto or stock price sends only a ticker symbol to Binance or Yahoo Finance — never your holdings, your name, or anything that identifies you.</li>
+      <li>Looking up a live crypto or stock price sends only a ticker symbol to Binance or Yahoo Finance, and converting an expense in another currency sends only the currency pair and the date — never your holdings, amounts, your name, or anything that identifies you.</li>
       <li>The only thing that ever leaves your device tied to <em>you</em> is an email address, and only if you choose to type one into the optional "Stay in touch" field in Settings.</li>
       <li>No ads, no analytics, no trackers, nothing sold to anyone.</li>
     </ul>
@@ -145,8 +145,8 @@
       face data, or anything biometric.
     </p>
     <p>
-      If you choose to log your <strong>Apple Pay</strong> payments with an iPhone Shortcut, your own phone runs the
-      shortcut and opens NetPath with a link carrying the amount and the shop name. NetPath does not access Wallet,
+      If you choose to turn on the <strong>double-tap expense</strong> with an iPhone Shortcut, your own phone runs the
+      shortcut and opens NetPath on the new-expense screen. NetPath does not access Wallet,
       your cards or your bank, and that information never leaves your device.
     </p>
     <p>
@@ -176,6 +176,11 @@
       </tr>
     </table>
     <p>Neither service receives your name, device ID, holdings, or any other identifying information from NetPath.</p>
+    <p>
+      If you log an expense in <strong>another currency</strong>, NetPath looks up the European Central Bank reference exchange rate
+      through the public Frankfurter service (frankfurter.dev). The request carries only the currency pair and the date — never the amount,
+      your name, or anything that identifies you. The last rate fetched is kept on your device so you can still log expenses offline.
+    </p>
   </section>
 
   <section>
