@@ -1,0 +1,157 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Términos de uso de NetPath</title>
+<style>
+@font-face { font-family: "Roboto"; font-weight: 400; font-display: swap; src: url("../assets/fonts/roboto-400.woff") format("woff"); }
+@font-face { font-family: "Roboto"; font-weight: 500; font-display: swap; src: url("../assets/fonts/roboto-500.woff") format("woff"); }
+@font-face { font-family: "Roboto"; font-weight: 700; font-display: swap; src: url("../assets/fonts/roboto-700.woff") format("woff"); }
+</style>
+<link rel="canonical" href="https://netpathapp.github.io/terminos/">
+<link rel="alternate" hreflang="en" href="https://netpathapp.github.io/terms/">
+<link rel="icon" href="../favicon.ico?v=2" sizes="any">
+  <link rel="icon" href="../assets/brand/app-icon.svg?v=2" type="image/svg+xml">
+  <link rel="icon" href="../assets/brand/favicon-32.png?v=2" type="image/png" sizes="32x32">
+  <link rel="apple-touch-icon" href="../assets/brand/apple-touch-icon.png?v=2">
+<style>
+  :root {
+    --bg: #D6D4CE;
+    --card: #FFFFFF;
+    --card2: #E7E5DF;
+    --fg: #121211;
+    --muted: #6B6A66;
+    --line: #C9C7C0;
+    --accent: #95D5B2;
+    --pos: #1E7A34;
+    color-scheme: light;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      --bg: #0C0C0B; --card: #1A1A18; --card2: #221F1D; --fg: #F3F3EE; --muted: #A7A6A1;
+      --line: #2E2E2B; --accent: #95D5B2; --pos: #9BE06A; color-scheme: dark;
+    }
+  }
+  :root[data-theme="dark"] {
+    --bg: #0C0C0B; --card: #1A1A18; --card2: #221F1D; --fg: #F3F3EE; --muted: #A7A6A1;
+    --line: #2E2E2B; --accent: #95D5B2; --pos: #9BE06A; color-scheme: dark;
+  }
+  * { box-sizing: border-box; }
+  body {
+    background: var(--bg); color: var(--fg);
+    font-family: 'Roboto', -apple-system, system-ui, sans-serif;
+    margin: 0; padding-inline: 20px; padding-block: 32px;
+  }
+  .wrap { max-width: 720px; margin: 0 auto; }
+  .logo-mark { width: 40px; height: 40px; border-radius: 22.4%; overflow: hidden; flex: none; display: flex; }
+  .logo-mark svg { display: block; }
+  header { display: flex; align-items: center; gap: 12px; margin-bottom: 28px; }
+  header .word { font-weight: 700; font-size: 17px; line-height: 1.2; }
+  header .sub { font-size: 12.5px; color: var(--muted); margin-top: 1px; }
+  h1 { font-size: 28px; font-weight: 700; letter-spacing: -0.3px; margin: 0 0 4px; text-wrap: balance; }
+  .updated { font-size: 13px; color: var(--muted); margin-bottom: 28px; }
+  .tldr { background: var(--card); border: 1px solid var(--line); border-radius: 18px; padding: 20px 22px; margin-bottom: 32px; }
+  .tldr .label {
+    display: inline-block; font-size: 11px; font-weight: 700; letter-spacing: 0.06em;
+    background: var(--accent); color: #081C15; padding: 4px 10px; border-radius: 999px;
+    text-transform: uppercase; margin-bottom: 12px;
+  }
+  .tldr ul { margin: 0; padding-left: 18px; }
+  .tldr li { margin-bottom: 8px; line-height: 1.5; font-size: 14.5px; }
+  .tldr li:last-child { margin-bottom: 0; }
+  .tldr strong { font-weight: 600; }
+  section { margin-bottom: 30px; }
+  h2 { font-size: 17px; font-weight: 700; margin: 0 0 10px; border-top: 1px solid var(--line); padding-top: 18px; }
+  section:first-of-type h2 { border-top: none; padding-top: 0; }
+  p { line-height: 1.65; font-size: 14.5px; margin: 0 0 12px; }
+  p:last-child { margin-bottom: 0; }
+  ul.plain { margin: 0 0 12px; padding-left: 18px; line-height: 1.6; font-size: 14.5px; }
+  ul.plain li { margin-bottom: 6px; }
+  .service-table { width: 100%; border-collapse: collapse; margin: 14px 0 4px; font-size: 13.5px; }
+  .service-table th {
+    text-align: left; font-size: 11px; letter-spacing: 0.04em; color: var(--muted);
+    font-weight: 600; text-transform: uppercase; padding: 0 10px 8px 0; border-bottom: 1px solid var(--line);
+  }
+  .service-table td { padding: 10px 10px 10px 0; border-bottom: 1px solid var(--line); vertical-align: top; line-height: 1.5; }
+  .service-table tr:last-child td { border-bottom: none; }
+  .service-table .svc { font-weight: 600; white-space: nowrap; }
+  .pill { display: inline-block; font-size: 11px; font-weight: 700; padding: 3px 9px; border-radius: 999px; background: var(--card2); color: var(--fg); }
+  .pill.local { background: color-mix(in srgb, var(--pos) 18%, transparent); color: var(--pos); }
+  .contact-box { background: var(--fg); color: var(--bg); border-radius: 18px; padding: 22px; margin-top: 8px; }
+  .contact-box h2 { color: var(--bg); border: none; padding-top: 0; }
+  .contact-box p { color: color-mix(in srgb, var(--bg) 78%, transparent); }
+  .contact-box .email {
+    display: inline-block; margin-top: 6px; font-weight: 700; font-size: 15px;
+    color: var(--bg); text-decoration: underline; text-underline-offset: 3px; word-break: break-all;
+  }
+  footer { margin-top: 36px; font-size: 12px; color: var(--muted); text-align: center; }
+  @media (max-width: 480px) { h1 { font-size: 24px; } }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <a href="../" aria-label="Volver a NetPath" style="display:contents;color:inherit;text-decoration:none">
+    <div class="logo-mark"><svg viewBox="0 0 100 100" width="40" height="40" aria-hidden="true"><rect width="100" height="100" fill="#081C15"/><g transform="translate(20.5 29.2) scale(0.1704)"><path fill="#95D5B2" d="M0 132A27 27 0 0 1 27 105H107Q137 105 153.1 79.7L187.9 25.3Q204 0 234 0H314A27 27 0 0 1 341 27V213A27 27 0 0 1 314 240H231A27 27 0 0 1 204 213V67.8Q204 55.8 197.5 65.9L153.1 135.4Q137 160.7 137 190.7V213A27 27 0 0 1 110 240H27A27 27 0 0 1 0 213Z"/></g></svg></div>
+    <div>
+      <div class="word">NetPath</div>
+      <div class="sub">Términos de uso</div>
+    </div>
+    </a>
+  </header>
+  <p class="updated" style="margin-bottom:8px"><a href="../terms/" hreflang="en" lang="en">Read in English</a></p>
+
+  <h1>Las reglas, claras y sin letra pequeña.</h1>
+  <p class="updated">Última actualización: 23 de noviembre de 2026</p>
+
+  <section>
+    <h2>1. Qué es NetPath</h2>
+    <p>NetPath es una aplicación para llevar tus gastos, tu patrimonio y tus inversiones. Al usarla aceptas estas condiciones. Si no estás de acuerdo con ellas, no la uses.</p>
+  </section>
+  <section>
+    <h2>2. Licencia de uso</h2>
+    <p>Te concedemos una licencia personal, no exclusiva e intransferible para usar NetPath en tus dispositivos, para tu uso particular. No puedes copiarla, modificarla, venderla ni intentar extraer su código.</p>
+  </section>
+  <section>
+    <h2>3. Prueba gratuita y suscripción</h2>
+    <p>NetPath incluye una prueba gratuita de 14 días con todo desbloqueado. Después, para seguir usándola, necesitas una suscripción de pago, anual o mensual. El precio de cada plan aparece en la pantalla de planes de la app y en la ficha de la tienda, antes de que confirmes la compra.</p>
+    <p>La prueba gratuita se puede usar una sola vez por cuenta de Apple o de Google. Si no cancelas antes de que acabe, la suscripción empieza y se te cobra el plan elegido.</p>
+    <p>La suscripción se renueva automáticamente hasta que la canceles. Para evitar el cobro de la siguiente renovación, cancélala al menos 24 horas antes de que termine el periodo en curso, desde los ajustes de tu cuenta de Apple (App Store) o de Google Play. El cobro se hace en tu cuenta de la tienda al confirmar la compra y en cada renovación.</p>
+    <p>Los pagos, las cancelaciones y los reembolsos los gestiona la tienda (Apple o Google), según sus condiciones. Los cambios de precio se te comunican a través de la tienda antes de que se apliquen.</p>
+  </section>
+  <section>
+    <h2>4. Cuando acaba la prueba o la suscripción</h2>
+    <p>Si la prueba o la suscripción terminan, NetPath se bloquea y solo muestra la pantalla de planes. <strong>Tus datos no se borran</strong>: siguen en tu dispositivo y puedes exportarlos desde esa pantalla cuando quieras. Al volver a suscribirte, recuperas el acceso a todo.</p>
+  </section>
+  <section>
+    <h2>5. Tus datos</h2>
+    <p>Tus datos financieros se guardan solo en tu dispositivo y nosotros no tenemos acceso a ellos, como explica la <a href="../privacidad/">política de privacidad</a>. Eso significa que tú eres responsable de tus copias de seguridad: si borras la app o pierdes el dispositivo sin haber exportado tus datos, no podemos recuperarlos.</p>
+  </section>
+  <section>
+    <h2>6. No es asesoramiento financiero</h2>
+    <p>NetPath ofrece cálculos, estimaciones e indicadores orientativos a partir de lo que tú introduces. No es asesoramiento financiero, fiscal, legal ni de inversión, y no te recomienda comprar ni vender nada. Los precios de mercado y los tipos de cambio proceden de servicios de terceros y pueden tener retrasos o errores; revisa siempre lo importante.</p>
+  </section>
+  <section>
+    <h2>7. Disponibilidad y cambios</h2>
+    <p>Intentamos que NetPath funcione bien, pero no garantizamos que esté siempre disponible ni libre de errores. Podemos cambiar o mejorar funciones, y actualizar estas condiciones; si el cambio es relevante, actualizaremos la fecha de esta página.</p>
+  </section>
+  <section>
+    <h2>8. Responsabilidad</h2>
+    <p>En la medida que permita la ley, NetPath se ofrece «tal cual» y no nos hacemos responsables de las decisiones que tomes con la información de la app ni de las pérdidas de datos por causas ajenas a nosotros. Nada de lo anterior limita los derechos que la ley reconoce a los consumidores.</p>
+  </section>
+  <section>
+    <h2>9. Ley aplicable</h2>
+    <p>Estas condiciones se rigen por la ley española y por la normativa europea de protección de los consumidores. Se aplican, además, las condiciones de la tienda (Apple o Google) a la compra de la suscripción.</p>
+  </section>
+
+  <div class="contact-box">
+    <h2>¿Preguntas, o quieres que borremos tu email?</h2>
+    <p>Escríbenos cuando quieras:</p>
+    <div class="email">barnacle1982@altmail.kr</div>
+  </div>
+
+  <footer>NetPath &middot; Estas condiciones describen el uso actual de la app y no sustituyen al asesoramiento legal.</footer>
+</div>
+</body>
+</html>
